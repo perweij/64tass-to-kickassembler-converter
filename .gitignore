@@ -1,0 +1,5 @@
+*.prg
+__pycache__/
+KickAss.jar
+download.md
+download.md.b64
